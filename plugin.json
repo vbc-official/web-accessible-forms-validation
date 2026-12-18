@@ -1,0 +1,17 @@
+{
+  "name": "web-accessible-forms-validation",
+  "displayName": "Accessible Complex Forms with Schema Validation (Xây dựng Form Phức tạp Chuẩn Accessibility với Schema Validation)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-accessible-forms-validation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Accessible Complex Forms with Schema Validation | Xây dựng Form Phức tạp Chuẩn Accessibility với Schema Validation - Phát triển form nhiều trường và nhiều bước đạt chuẩn WCAG 2.2 AA",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-accessible-forms-validation (Xây dựng Form Phức tạp Chuẩn Accessibility với Schema Validation) to my current task",
+    "Validate inputs and checklist for web-accessible-forms-validation"
+  ]
+}
